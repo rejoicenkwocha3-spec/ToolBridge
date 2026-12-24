@@ -2,7 +2,7 @@
 
 A full-stack SaaS that gives any AI secure, governed access to your apps: tool catalog, encrypted account vault, Allow/Ask/Block permissions, approvals inbox, audit log, MCP gateway, API keys, credits and Stripe billing.
 
-**Stack:** Next.js 16 (App Router) · React 19 · TypeScript · Tailwind CSS 4 · Supabase (Auth, Postgres, RLS) · Gemini · Stripe Payment Links.
+**Stack:** Next.js 15 (App Router) · React 19 · TypeScript · Tailwind CSS 4 · Supabase (Auth, Postgres, RLS) · Gemini · Stripe Payment Links.
 
 ## Run locally
 ```

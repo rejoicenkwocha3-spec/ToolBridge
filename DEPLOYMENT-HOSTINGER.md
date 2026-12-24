@@ -29,3 +29,7 @@ git clone … && cd ToolBridge && npm ci && npm run build
 PORT=3000 pm2 start server.js --name toolbridge
 ```
 Put Nginx/Caddy in front for HTTPS.
+
+## Troubleshooting
+- **`GLIBC_2.29 not found` / `@next/swc-linux-x64-gnu` in the build log:** Hostinger's build server has an old glibc, so Next falls back to its WASM compiler. This project is pinned to Next 15 (webpack) for that reason; Next 16's Turbopack cannot build with the WASM fallback. Do not upgrade to Next 16 on this host.
+- Use Node 20 or 22 in the Hostinger app settings.
